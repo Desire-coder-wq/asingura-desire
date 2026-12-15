@@ -46,7 +46,7 @@ export default function About() {
             </div>
           </div>
 
-          {/* Right — quote card */}
+          {/* Right quote card */}
           <div
             className="relative rounded-2xl p-8 overflow-hidden"
             style={{ background: 'linear-gradient(135deg, rgba(139,92,246,0.15), rgba(6,182,212,0.1))', border: '1px solid rgba(255,255,255,0.08)' }}

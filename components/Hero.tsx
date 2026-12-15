@@ -78,7 +78,7 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right — profile image */}
+          {/* Right profile image */}
           <div className="flex justify-center md:justify-end">
             <div className="relative">
               {/* Glow rings */}
