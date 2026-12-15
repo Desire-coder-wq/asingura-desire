@@ -23,7 +23,7 @@ export default function Contact() {
         <h2 className="section-title text-white">
           Let&apos;s <span className="gradient-text">Connect</span>
         </h2>
-        <p className="text-center text-gray-500 mb-16">Have a project? Reach out — I&apos;ll respond within 24 hours.</p>
+        <p className="text-center text-gray-500 mb-16">Have a project? Reach out, and I&apos;ll respond within 24 hours.</p>
 
         <div className="grid lg:grid-cols-2 gap-10 max-w-5xl mx-auto">
           {/* Info */}

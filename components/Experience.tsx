@@ -2,22 +2,22 @@
 
 const experiences = [
   {
-    role: 'Full-Stack Developer (Apprenticeship)',
+    role: 'Full Stack Developer (Apprenticeship)',
     company: 'BeyondSports UG',
     period: '6 months',
     type: 'Apprenticeship',
     description:
-      'Gained hands-on experience building real-world production applications used by real users. Built the corporate wellness platform with GPS activity tracking, fitness challenges, leaderboards, and NestJS backend. The app is live at beyondsports.fitness.',
+      'Gained practical experience building real world production applications used by real users. Built the corporate wellness platform with GPS activity tracking, fitness challenges, leaderboards, and NestJS backend. The app is live at beyondsports.fitness.',
     tech: ['React Native', 'NestJS', 'Prisma', 'PostgreSQL', 'GPS Tracking'],
     highlight: true,
   },
   {
-    role: 'Full-Stack Developer',
+    role: 'Full Stack Developer',
     company: 'RSK Technologies Group',
     period: 'Contract',
     type: 'Contract',
     description:
-      'Built and launched the company website for RSK Technologies — a software solutions company. The site is live at rsktech.net, handling real visitors and clients. Implemented modern Next.js architecture with TypeScript and Tailwind CSS.',
+      'Built and launched the company website for RSK Technologies, a software solutions company. The site is live at rsktech.net, serving real visitors and clients. Implemented modern Next.js architecture with TypeScript and Tailwind CSS.',
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS'],
     highlight: false,
   },
@@ -27,7 +27,7 @@ const experiences = [
     period: 'Ongoing',
     type: 'Freelance',
     description:
-      'Delivered multiple client projects including a rental management system with Flutterwave payments and automated SMS invoices, a furniture inventory system, and a college push-notification app built in Kotlin for Android. Shipped mobile apps to production on Google Play.',
+      'Delivered multiple client projects including a rental management system with Flutterwave payments and automated SMS invoices, a furniture inventory system, and a college push notification app built in Kotlin for Android. Shipped mobile apps to production on Google Play.',
     tech: ['React Native', 'Kotlin', 'Node.js', 'Flutterwave', 'AWS', 'Docker'],
     highlight: false,
   },
@@ -47,7 +47,7 @@ export default function Experience() {
           Work <span className="gradient-text">Experience</span>
         </h2>
         <p className="text-center text-gray-500 mb-16 max-w-xl mx-auto">
-          Real-world experience building and shipping production applications
+          Real world experience building and shipping production applications
         </p>
 
         <div className="relative max-w-3xl mx-auto">

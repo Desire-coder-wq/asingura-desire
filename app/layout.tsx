@@ -17,9 +17,9 @@ const syne = Syne({
 })
 
 export const metadata: Metadata = {
-  title: 'Asingura Rose Desire | Full-Stack & Mobile Developer',
-  description: 'Professional portfolio of Asingura Rose Desire — Full-Stack and Mobile App Developer based in Uganda.',
-  keywords: ['React Native', 'Next.js', 'NestJS', 'Full-Stack Developer', 'Uganda'],
+  title: 'Asingura Rose Desire | Full Stack & Mobile Developer',
+  description: 'Professional portfolio of Asingura Rose Desire, Full Stack and Mobile App Developer based in Uganda.',
+  keywords: ['React Native', 'Next.js', 'NestJS', 'Full Stack Developer', 'Uganda'],
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

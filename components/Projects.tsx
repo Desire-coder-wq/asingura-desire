@@ -103,7 +103,7 @@ const projects: Project[] = [
   {
     title: 'RSK Technologies',
     description:
-      'Company website for RSK Technologies Group — a software solutions company. Live in production at rsktech.net, serving real clients.',
+      'Company website for RSK Technologies Group, a software solutions company. Live in production at rsktech.net, serving real clients.',
     tech: ['Next.js', 'TypeScript', 'Tailwind CSS'],
     github: 'https://github.com/Desire-coder-wq/rsk-tech',
     demo: 'https://rsktech.net/',
@@ -161,7 +161,7 @@ const projects: Project[] = [
   {
     title: 'College Alert',
     description:
-      'Real-time push notification system for educational institutions built in Kotlin for Android using Android Studio. Students get instant alerts for announcements, schedules, and emergencies.',
+      'Real time push notification system for educational institutions built in Kotlin for Android using Android Studio. Students get instant alerts for announcements, schedules, and emergencies.',
     tech: ['Kotlin', 'Android Studio', 'NestJS', 'WebSockets', 'Firebase'],
     github: 'https://github.com/Desire-coder-wq/college-alert',
     demo: '#',
@@ -510,7 +510,7 @@ function FeaturedProjectCard({ project }: { project: Project }) {
       <div className="grid gap-7">
         <div className="space-y-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/10 px-3 py-1 text-xs font-semibold text-emerald-200">
-            <FaServer /> Real-world production app
+            <FaServer /> Real world production app
           </div>
 
           <div>
@@ -622,7 +622,7 @@ export default function Projects() {
             <span className="typing-project-title">My Projects</span>
           </h2>
           <p className="mx-auto max-w-2xl text-center text-gray-500">
-            A focused showcase of apps, websites, and demos — led by real-world products already used by people and businesses.
+            A focused showcase of apps, websites, and demos, led by real world products already used by people and businesses.
           </p>
         </div>
 

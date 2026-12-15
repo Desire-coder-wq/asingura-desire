@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Asingura Rose Desire Portfolio
 
-## Getting Started
+A single page portfolio built with Next.js 14, React, TypeScript, and Tailwind CSS.
 
-First, run the development server:
+## Run locally
 
 ```bash
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy to Cloudflare Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+This site is exported as static files. `npm run build` creates the `out` directory, which the GitHub Actions workflow deploys to Cloudflare Pages. The site does not need a Next.js server at runtime.
 
-## Learn More
+### One time setup
 
-To learn more about Next.js, take a look at the following resources:
+1. In Cloudflare, create a Pages project using **Direct Upload**. Note its project name. If you already have a project connected to Cloudflare Git integration, disable its automatic production builds to avoid deploying the same push twice.
+2. In your GitHub repository, open **Settings**, then **Secrets and variables**, then **Actions**.
+3. Add repository secrets named `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Create an API token with the **Account / Cloudflare Pages / Edit** permission.
+4. Add a repository variable named `CLOUDFLARE_PAGES_PROJECT_NAME` and set it to the Pages project name from step 1.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+After setup, each push to `main` runs type checking, linting, and a production build. If those checks pass, GitHub Actions deploys the generated `out` directory to Cloudflare Pages. Pull requests run the checks and build without deploying to production.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Connect a custom domain from the Pages project in the Cloudflare dashboard after the first successful deployment.
 
-## Deploy on Vercel
+## Static hosting notes
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The Next.js configuration uses `output: 'export'` and disables the built in image optimizer because Cloudflare Pages serves static assets. Server APIs, middleware, and other features that require a Next.js server are not part of this deployment.

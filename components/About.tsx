@@ -23,14 +23,14 @@ export default function About() {
           {/* Left */}
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed text-lg">
-              I&apos;m a full‑stack & mobile developer with expertise in{' '}
+              I&apos;m a full stack & mobile developer with expertise in{' '}
               <span className="text-violet-400 font-semibold">
                 JavaScript/TypeScript, React Native, Next.js, NestJS, and PostgreSQL
               </span>.
-              I design high‑performance digital ecosystems — from corporate wellness platforms to rental automation systems.
+              I design high performance digital ecosystems, from corporate wellness platforms to rental automation systems.
             </p>
             <p className="text-gray-400 leading-relaxed">
-              Passionate about crafting maintainable code, real‑time features, and seamless UX across all devices. I&apos;ve shipped production apps used by real people — including a wellness platform, property management tool, and a school alert system built with Kotlin for Android.
+              Passionate about crafting maintainable code, real time features, and seamless UX across all devices. I&apos;ve shipped production apps used by real people, including a wellness platform, property management tool, and a school alert system built with Kotlin for Android.
             </p>
 
             <div className="grid grid-cols-3 gap-4 pt-4">
@@ -53,10 +53,10 @@ export default function About() {
           >
             <div className="absolute top-4 right-6 text-7xl text-white/5 font-serif select-none">&quot;</div>
             <div className="text-5xl text-violet-400 mb-4 font-serif leading-none">&quot;</div>
-            <p className="text-gray-200 text-lg italic leading-relaxed">
-              Building resilient software that drives business growth — from MVP launch to enterprise scaling.
+            <p className="text-gray-200 text-lg leading-relaxed">
+              Building resilient software that drives business growth, from MVP launch through enterprise scaling.
             </p>
-            <div className="mt-6 text-violet-300 font-semibold">— Rose Desire, Lead Developer</div>
+            <div className="mt-6 text-violet-300 font-semibold">Rose Desire, Lead Developer</div>
 
             <div className="mt-8 pt-6 border-t border-white/10 space-y-3">
               <a

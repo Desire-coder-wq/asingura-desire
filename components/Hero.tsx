@@ -30,7 +30,7 @@ export default function Hero() {
 
             <div>
               <p className="text-gray-400 text-lg mb-2" style={{ fontFamily: 'var(--font-syne)' }}>
-                Full‑Stack & Mobile Developer
+                Full Stack & Mobile Developer
               </p>
               <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold leading-[1.05]" style={{ fontFamily: 'var(--font-syne)' }}>
                 <span className="typing-name">Asingura Rose Desire</span>
@@ -38,8 +38,8 @@ export default function Hero() {
             </div>
 
             <p className="text-gray-400 text-lg leading-relaxed max-w-md">
-              I build scalable web & mobile solutions — React Native, Next.js, NestJS, PostgreSQL.
-              Turning ideas into high‑impact digital products.
+              I build scalable web & mobile solutions with React Native, Next.js, NestJS, and PostgreSQL.
+              Turning ideas into high impact digital products.
             </p>
 
             <div className="flex flex-wrap gap-4">
