@@ -53,7 +53,7 @@ export default function About() {
           >
             <div className="absolute top-4 right-6 text-7xl text-white/5 font-serif select-none">&quot;</div>
             <div className="text-5xl text-violet-400 mb-4 font-serif leading-none">&quot;</div>
-            <p className="text-gray-200 text-lg italic leading-relaxed">
+            <p className="text-gray-200 text-lg leading-relaxed">
               Building resilient software that drives business growth, from MVP launch through enterprise scaling.
             </p>
             <div className="mt-6 text-violet-300 font-semibold">Rose Desire, Lead Developer</div>
